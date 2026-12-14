@@ -1,0 +1,31 @@
+{
+  "name": "gpt-subscribe-protocol-web",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "test:team": "node scripts/test-team.mjs",
+    "test:saved-card": "node scripts/test-saved-card.mjs",
+    "test:protocol-bind": "node scripts/test-protocol-bind.mjs",
+    "test:purchase-intent": "node scripts/test-purchase-intent.mjs",
+    "test:quick-pay": "node scripts/test-quick-pay.mjs",
+    "test:utils": "node scripts/test-frontend-utils.mjs"
+  },
+  "dependencies": {
+    "@mantine/core": "^9.7.2",
+    "@mantine/hooks": "^9.7.2",
+    "@tabler/icons-react": "^3.49.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0"
+  }
+}

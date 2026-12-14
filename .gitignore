@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+apps/web/dist/
+*.tsbuildinfo
+
+# Local data, secrets, configs (NEVER commit)
+data/
+config/
+runtime/
+.env
+.env.*
+!.env.example
+*.har
+*.key
+*.pem
+*.db
+*.sqlite
+*.sqlite3
+*.session.json
+
+# OS
+.DS_Store
+Thumbs.db
